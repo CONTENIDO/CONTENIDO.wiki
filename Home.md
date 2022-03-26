@@ -1,5 +1,5 @@
 # CONTENIDO Developer Wiki
-Please see https://docs.contenido.org/ for a more extensive documentation.
+Please see https://contenido.atlassian.net/wiki/spaces for a more extensive documentation.
 
 ## Which PHP versions should CONTENIDO support?
 > CONTENIDO should not try to be compatible with PHP 5.
