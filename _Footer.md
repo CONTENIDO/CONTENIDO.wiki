@@ -1,1 +1,1 @@
-[CONTENIDO Website](https://www.contenido.org) - [Forum Contenido](https://forum.contenido.org)
+[CONTENIDO Website](https://www.contenido.org) - [Forum CONTENIDO](https://forum.contenido.org)
